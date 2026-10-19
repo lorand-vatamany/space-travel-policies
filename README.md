@@ -8,6 +8,7 @@ The apps' source repos stay private; only these pages are public.
 |---|---|
 | Space Travel | https://lorand-vatamany.github.io/space-travel-policies/privacy-policy.html |
 | First Cut | https://lorand-vatamany.github.io/space-travel-policies/first-cut/privacy-policy.html |
+| 2D Plane War | https://lorand-vatamany.github.io/space-travel-policies/plane-war/privacy-policy.html |
 
 ## Layout
 
@@ -15,6 +16,7 @@ The apps' source repos stay private; only these pages are public.
 index.html                     home page listing every app
 privacy-policy.html            Space Travel (kept at the root: its URL is already in Play Console)
 first-cut/privacy-policy.html  First Cut
+plane-war/privacy-policy.html  2D Plane War
 <app-name>/...                 one folder per new app
 ```
 
