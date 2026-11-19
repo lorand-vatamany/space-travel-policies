@@ -6,7 +6,7 @@ The apps' source repos stay private; only these pages are public.
 
 | App | Privacy policy URL (as entered in Play Console) |
 |---|---|
-| Space Travel | https://lorand-vatamany.github.io/space-travel-policies/privacy-policy.html |
+| Riftwing (formerly Space Travel) | https://lorand-vatamany.github.io/space-travel-policies/privacy-policy.html |
 | First Cut | https://lorand-vatamany.github.io/space-travel-policies/first-cut/privacy-policy.html |
 | 2D Plane War | https://lorand-vatamany.github.io/space-travel-policies/plane-war/privacy-policy.html |
 
@@ -18,7 +18,7 @@ The apps' source repos stay private; only these pages are public.
 
 ```
 index.html                     home page listing every app
-privacy-policy.html            Space Travel (kept at the root: its URL is already in Play Console)
+privacy-policy.html            Riftwing (kept at the root: its URL is already in Play Console)
 first-cut/privacy-policy.html  First Cut
 plane-war/privacy-policy.html  2D Plane War
 pocket-narrator/terms-of-service.html  Pocket Narrator terms of service
